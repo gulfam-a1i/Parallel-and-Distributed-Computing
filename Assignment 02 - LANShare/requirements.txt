@@ -1,0 +1,5 @@
+PySide6>=6.5        # desktop GUI (Qt)
+psutil>=5.9         # interface names + link speed (optional, app works without it)
+# development only
+pytest>=7
+pyinstaller>=6      # build LANShare.exe

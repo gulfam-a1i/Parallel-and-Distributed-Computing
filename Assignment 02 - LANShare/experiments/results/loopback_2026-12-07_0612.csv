@@ -1,0 +1,14 @@
+experiment,case,files,size_bytes,size,compressed,sent_bytes,seconds,MB_per_s,files_per_s,verified
+E1,single file 1 MB,1,1048576,1.0 MB,no,1048576,0.004,284.9,284.9,paths+sizes+hashes identical
+E1,single file 10 MB,1,10485760,10.0 MB,no,10485760,0.01,965.0,96.5,paths+sizes+hashes identical
+E1,single file 100 MB,1,104857600,100.0 MB,no,104857600,0.123,811.9,8.1,paths+sizes+hashes identical
+E1,single file 500 MB,1,524288000,500.0 MB,no,524288000,0.612,816.5,1.6,paths+sizes+hashes identical
+E2,1 files x 100.0 MB,1,104857600,100.0 MB,no,104857600,0.093,1070.6,10.7,paths+sizes+hashes identical
+E2,10 files x 10.0 MB,10,104857600,100.0 MB,no,104857600,0.117,858.1,85.8,paths+sizes+hashes identical
+E2,100 files x 1.0 MB,100,104857600,100.0 MB,no,104857600,0.136,737.9,737.9,paths+sizes+hashes identical
+E2,1000 files x 102.4 KB,1000,104857000,100.0 MB,no,104857000,0.415,241.1,2410.7,paths+sizes+hashes identical
+E3,nested folder (3 levels + empty),133,262144000,250.0 MB,no,262144000,0.326,767.3,408.2,paths+sizes+hashes identical
+E4,"text/CSV folder, no compression",20,104858579,100.0 MB,no,104858579,0.121,827.1,165.4,paths+sizes+hashes identical
+E4,"text/CSV folder, zip compression",20,104858579,100.0 MB,yes,21414299,4.105,24.4,4.9,paths+sizes+hashes identical
+E4,"media-like folder, no compression",20,104857600,100.0 MB,no,104857600,0.108,926.5,185.3,paths+sizes+hashes identical
+E4,"media-like folder, zip compression",20,104857600,100.0 MB,yes,104891542,2.461,40.6,8.1,paths+sizes+hashes identical
